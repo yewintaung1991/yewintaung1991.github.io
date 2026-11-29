@@ -1,2 +1,39 @@
 <h1>hello world</h1>
 <h1>My Name is Ye Wint Aung.</h1>
+
+getdata();
+                function getdata() {
+                    let studetnData = localStorage.getItem('mystudent');
+                    if (studetnData);
+                    comsole.log(studetnData);
+                    let j = 1;
+                    let data = '';
+                    $.each(studetnArray, function (i, v) {
+                        console.log(i)
+                        console.log(v);
+                        console.log(v.studentName);
+                        let Name = v.Name;
+                        let Age = v.Age;
+                        let Email = v.Email;
+                        let Phone = v.Phone;
+                        let Year = v.Year;
+                        console.log(Name, Age, Email, Phone, Year);
+
+                        data += `<tr>
+                                        <td>${j++}</td>
+                                        <td>${name}</td>
+                                        <td>${age}</td>
+                                        <td>${email}</td>
+                                        <td>${phone}</td>
+                                        <td>${year}</td>
+                                        <td>
+                                        <buttom class = "delete" data-index="${i}">Delete</buttom>
+                                        <buttom class = "edit" data-index=${i}>Edit</buttom>
+                                        </td>
+                                        </tr>`
+
+
+                    })
+                    console.log(data);
+                    $('#student-list').html(data);
+                }
