@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <section class="grid-menu">
+  <!-- Row 1 -->
+  <div class="grid-item">
+    <div class="icon-circle"><i class="fa-solid fa-car accent-red"></i></div>
+    <div class="grid-label">中古車検索</div>
+    <div class="grid-sub-label">Used car search</div>
+  </div>
+
+  <!-- ဘေးမှာ အသစ်ထပ်ထည့်ထားတဲ့ Used car search အကွက် -->
+  <div class="grid-item">
+    <div class="icon-circle"><i class="fa-solid fa-magnifying-glass accent-red"></i></div>
+    <div class="grid-label">Used car<br>search</div>
+  </div>
+
+  <div class="grid-item">
+    <div class="grid-badge">シビックタイプRあり</div>
+    <div class="icon-circle"><i class="fa-solid fa-car-side accent-gold"></i></div>
+    <div class="grid-label">新車検索</div>
+  </div>
+  <div class="grid-item">
+    <div class="icon-circle"><i class="fa-solid fa-yen-sign accent-pink"></i></div>
+    <div class="grid-label">クルマ買取</div>
+  </div>
+</section>
+    
+</body>
+</html>

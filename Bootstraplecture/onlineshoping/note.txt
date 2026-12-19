@@ -1,0 +1,25 @@
+UX/UI
+
+logo
+color
+font
+image
+
+
+online shopping
+
+1 home
+2 about
+3 contact
+4 faq
+5 checkout
+category
+login
+payment
+delivery
+myaccount
+search
+shophistory
+profile
+review
+
