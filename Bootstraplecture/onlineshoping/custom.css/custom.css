@@ -229,3 +229,7 @@ body {
 .footer-social a:hover {
   color: var(--brand-red);
 }
+.blog_hover:hover {
+    color: #ff3137;
+    
+}
