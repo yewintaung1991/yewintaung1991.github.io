@@ -1,0 +1,187 @@
+@font-face {
+  font-family: "PlaywriteARGuides-Regular";
+  src: url("fonts/PlaywriteARGuides-Regular.woff2") format("woff2"),
+       url("fonts/PlaywriteARGuides-Regular.woff") format("woff");
+}
+body {
+  font-family: "PlaywriteARGuides-Regular", sans-serif;
+  margin: 0;
+  padding: 0;
+}
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+.logo {
+    width: 150px;
+    height: 90px;
+}
+.nav-link:hover {
+    color: #ff0000;
+}
+.nav_hover:hover {
+    color: #ff0000;
+    }
+.row.justify-content\:.center {
+  justify-content: center !important;
+}
+
+
+.site-header {
+  display: flex;
+  align-items: center;          /* ဘယ်/ညာ အလယ်တည့်တည့် ညှိမယ် */
+  justify-content: space-between; /* Logo ကို ဘယ်ဘက်၊ Menu ကို ညာဘက် */
+  padding: 10px 24px;
+  background-color: #bdc7f6;
+  border-bottom: 1px solid #e5e7eb;
+}
+
+.brand-logo {
+  height: 48px;                 /* ဘယ်ဘက်ထောင့်မှာ သေးသေးလေး ပေါ်အောင် */
+  width: auto;                  /* ပုံအချိုးအစား မပျက်စေရန် */
+  display: block;
+}
+
+.nav-links {
+  display: flex;
+  gap: 20px;
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: #1f2937;
+  font-weight: 600;
+}
+
+.page-content {
+  padding: 32px 24px;
+}
+.hero {
+  position: relative;
+  min-height: 500px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  background: #f3f4f6;
+  padding: 48px 20px;
+}
+.logo-color {
+  color: var(--brand-red);
+}
+
+.title-underline {
+  width: 64px;
+  height: 3px;
+  background-color: var(--brand-red);
+  border-radius: 1200px ;
+}
+
+.search-input {
+  width: 190px;
+}
+.logo-color{
+  color: #7e6fed;
+}
+/* Product Image Wrapper ကို Relative သတ်မှတ်ပေးရန် */
+.product-img-wrap {
+  position: relative !important;
+  overflow: hidden;
+}
+
+/* Sale Badge ကို ဘယ်ဘက်အပေါ်ထောင့်မှာ နေရာချခြင်း */
+.badge-sale {
+  position: absolute !important;
+  top: 10px !important;
+  left: 10px !important;
+  background: #ff4757 !important; /* အနီရောင် */
+  color: white !important;
+  padding: 4px 10px !important;
+  border-radius: 4px !important;
+  font-weight: bold !important;
+  font-size: 12px !important;
+  z-index: 5;
+}
+
+/* Wishlist Button (အသည်းပုံ) ကို Sale အောက်မှာ နေရာချခြင်း */
+.btn-wishlist {
+  position: absolute !important;
+  top: 40px !important; /* Sale tag ရဲ့ အောက်မှာ ဖြစ်စေရန် */
+  left: 10px !important;
+  background: white !important;
+  border: none !important;
+  color: #ff4757 !important;
+  width: 30px !important;
+  height: 30px !important;
+  border-radius: 50% !important;
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.2) !important;
+  z-index: 5;
+}
+/* Column တွေကြား အကွာအဝေးကို ပြောင်းလဲခြင်း */
+.row {
+  gap: 10px !important; /* သင်နှစ်သက်ရာ pixel (px) ကို ပြောင်းနိုင်ပါတယ် */
+}
+img.card-img-top.product-img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover; /* ပုံမရှုံ့ဘဲ container နဲ့ အညီဖြစ်စေရန် */
+}
+.footer-link {
+  color: rgba(255, 255, 255, 0.78);
+  transition: color 0.2s ease;
+}
+
+.footer-link:hover {
+  color: #f5d061;
+}
+
+.footer-social {
+  color: #f5d061;
+  transition: transform 0.2s ease, color 0.2s ease;
+}
+
+.footer-social:hover {
+  color: #fff3b0;
+  transform: translateY(-2px);
+}
+.site-footer {
+  background-color: #161d29; /* ပုံထဲက အမဲရောင်/နက်ပြာရင့် */
+  color: #ffffff;
+}
+
+.footer-links li {
+  margin-bottom: 6px;
+}
+
+.footer-links a {
+  color: #f5d061;
+  text-decoration: none;
+  transition: color 0.2s ease;
+}
+
+.footer-links a:hover {
+  color: #f5d061;
+}
+
+.footer-social a {
+  color: #f5d061;
+  font-size: 1.1rem;
+  transition: color 0.2s ease;
+}
+
+.footer-social a:hover {
+  color: var(--brand-red);
+}
+.blog_hover:hover {
+    color: #ff3137;
+    
+}
+footer {
+  background-color: #1e40af;
+  color: #503ced;
+}

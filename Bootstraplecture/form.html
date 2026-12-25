@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Form Lesson</title>
+    <link rel="stylesheet" href="bootstrap/css/bootstrap.min.css">
+    <script src="bootstrap/js/bootstrap.bundle.min.js"></script>
+</head>
+
+<body>
+    <h1 class="text-center fg-danger my-5">Student Register</h1>
+
+    <div class="container">
+        <div class="row">
+            <div class="col-12 md:offset-2 md:col-8 lg:offset-3 lg:col-6">
+                <form action="">
+                    <div class="mb-5">
+                        <label for="photo">Photo</label>
+                        <input type="file" id="photo" name="photo" class="form-control">
+                        </div>
+                        <div class="mb-5">
+                        <label for="name">Name</label>
+                        <input type="text" id="name" placeholder="Enter Your Name" name="name" class="form-control">
+                        </div>
+                        <div class="mb-5">
+                        <label for="name">Name</label>
+                        <input type="text" id="name" placeholder="Enter Your Name" name="name" class="form-control">
+                     </div>
+                     <div class="mb-5">
+                        <label for="email">Email</label>
+                        <input type="text" id="email" placeholder="Enter Your Email" name="email" class="form-control">
+                    </div>
+                    <div class="mb-5">
+                        <label for="password">Password</label>
+                        <input type="text" id="password" placeholder="Enter Your password" name="password"
+                            class="form-control">
+                    </div>
+                    <div class="mb-5">
+                        <label for="phone">Phone</label>
+                        <input type="number" id="phone" placeholder="Enter Your Phone" name="phone"
+                            class="form-control">
+                        <div class="mb-5">
+                            <label for="gender" class="form-label">Gender</label>
+                            <div>
+                                <input type="radio" name="gender" id="male" value="Male">
+                                <label for="male">Male</label>
+                            </div>
+                            <div>
+                                <input type="radio" name="gender" id="female" value="Female">
+                                <label for="female">Female</label>
+                            </div>
+                        </div>
+                        <div class="mb-5">
+                            <label for="">Hobbies</label>
+                            <div class="form-field">
+                                <input type="checkbox" class="form-check-input" name="hobbies" id="reading"
+                                    value="Reading">
+                                <label for="reading">Reading</label>
+                            </div>
+                            <div class="form-field">
+                                <input type="checkbox" class="form-check-input" name="hobbies" id="swimming"
+                                    value="Swimming">
+                                <label for="swimming">Swimming</label>
+                            </div>
+                            <div class="form-field">
+                                <input type="checkbox" class="form-check-input" name="hobbies" id="traveling"
+                                    value="Traveling">
+                                <label for="traveling">Traveling</label>
+                            </div>
+                        </div>
+                        <div class="mb-5">
+                            <label for="education">Education</label>
+                            <select name="education" id="education" class="form-select">
+                                <option value="">Select Your Education</option>
+                                <option value="High School">High School</option>
+                                <option value="Diploma">Diploma</option>
+                                <option value="Bachelor">Bachelor</option>
+                                <option value="Master">Master</option>
+                            </select>
+                        </div>
+                        <div class="mb-5">
+                            <label for="address" class="form-label">Address</label>
+                            <textarea name="address" id="address" cols="30" rows="5" class="form-control"></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary theme-success float-end">Submit</button>    
+                    </div>
+
+                </form>
+            </div>
+        </div>
+    </div>
+
+
+</body>
+
+</html>
