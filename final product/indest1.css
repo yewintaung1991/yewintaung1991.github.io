@@ -18,11 +18,18 @@ body {
     height: 90px;
 }
 .nav-link:hover {
-    color: #ff0000;
+    color:#f5d061;
 }
 .nav_hover:hover {
-    color: #ff0000;
+    color: #f5d061;;
     }
+header {
+  padding-right: 40px !important;
+}
+header nav{
+  gap: 40px !important;
+}
+
 .row.justify-content\:.center {
   justify-content: center !important;
 }
@@ -50,8 +57,11 @@ body {
 
 .nav-links a {
   text-decoration: none;
-  color: #1f2937;
+  color: #4085e6;
   font-weight: 600;
+}
+.fa-heart,.fa-cart-shopping {
+  color: #0099ff;
 }
 
 .page-content {
@@ -82,7 +92,7 @@ body {
   width: 190px;
 }
 .logo-color{
-  color: #7e6fed;
+  color: #b3aced;
 }
 /* Product Image Wrapper ကို Relative သတ်မှတ်ပေးရန် */
 .product-img-wrap {
@@ -121,6 +131,29 @@ body {
   box-shadow: 0 2px 4px rgba(0,0,0,0.2) !important;
   z-index: 5;
 }
+.btn-wishlist.active {
+  background: #ff4757 !important;
+  color: white !important;
+}
+.btn-cart {
+  width: 42px !important;
+  height: 42px !important;
+  padding: 0 !important;
+  border-radius: 50% !important;
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+}
+
+.btn-cart:hover {
+  transform: scale(1.1);
+}
+
+.btn-cart.active {
+  background: #0f172a;
+  color: #f5d061;
+}
+
 /* Column တွေကြား အကွာအဝေးကို ပြောင်းလဲခြင်း */
 .row {
   gap: 10px !important; /* သင်နှစ်သက်ရာ pixel (px) ကို ပြောင်းနိုင်ပါတယ် */
@@ -184,4 +217,104 @@ img.card-img-top.product-img {
 footer {
   background-color: #1e40af;
   color: #503ced;
+}
+body {
+  margin: 0;
+  background-color: #f8fafc;
+  color: #0f172a;
+  font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+}
+
+.about-section {
+  max-width: 1140px;
+  margin: 0 auto;
+  padding: 48px 20px;
+  text-align: center;
+}
+
+.about-logo {
+  display: block;
+  width: 180px;
+  max-width: 100%;
+  height: auto;
+  margin: 0 auto 18px;
+}
+
+.about-title {
+  font-weight: 700;
+  margin: 0 0 8px;
+  color: #0f172a;
+}
+
+.about-subtitle {
+  color: #64748b;
+  margin: 0 0 40px;
+}
+
+/* Card ၃ ခုကို Desktop မှာ အမြဲ ဘေးချင်းယှဉ်ထားရန် */
+.cards-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 24px;
+  align-items: stretch;
+}
+
+.info-card {
+  background: #ffffff;
+  border-radius: 14px;
+  padding: 28px 22px;
+  box-shadow: 0 6px 20px rgba(15, 23, 42, 0.06);
+  text-align: center;
+}
+
+.info-icon {
+  font-size: 36px;
+  margin-bottom: 12px;
+}
+
+.info-card h3 {
+  font-size: 18px;
+  font-weight: 700;
+  margin: 0 0 10px;
+  color: #0f172a;
+}
+
+.info-card p {
+  margin: 0;
+  color: #475569;
+  line-height: 1.7;
+  font-size: 15px;
+}
+
+.site-footer {
+  background: #131637;
+  color: #f5f5f4;
+  text-align: center;
+  padding: 28px 20px;
+  margin-top: 48px;
+  border-top: 3px solid #d4af37;
+}
+
+.site-footer .brand {
+  font-size: 18px;
+  font-weight: 700;
+  margin-bottom: 6px;
+}
+
+.site-footer p {
+  margin: 0 0 8px;
+  font-size: 14px;
+  color: #e2e8f0;
+}
+
+.site-footer .contact {
+  font-size: 13px;
+  color: #cbd5e1;
+}
+
+/* ဖုန်း/မျက်နှာပြင်ကျဉ်းရင် ၁ ကော်လံ ပြန်ဖြစ်အောင် */
+@media (max-width: 900px) {
+  .cards-grid {
+    grid-template-columns: 1fr;
+  }
 }
